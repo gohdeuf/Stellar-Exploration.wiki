@@ -1,0 +1,1 @@
+This game is made in Godot 4.7 and you need the [godot-sqlite addon](https://github.com/2shady4u/godot-sqlite) and also [lua-gdextension](https://github.com/gilzoide/lua-gdextension) for the game to work correctly.
